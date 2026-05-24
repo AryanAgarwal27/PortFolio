@@ -1,0 +1,6 @@
+# Playwright MCP session logs and intermediate snapshots — local-only.
+.playwright-mcp/
+
+# OS noise
+.DS_Store
+Thumbs.db

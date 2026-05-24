@@ -1,0 +1,23 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+
+.env
+.env.local
+.env*.local
+
+# data/maya.db is intentionally NOT ignored — Vercel reads it at runtime,
+# so the seeded SQLite file ships with the deployment.
+data/maya.db-wal
+data/maya.db-shm
+
+.DS_Store
+*.log
+
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+.vercel
